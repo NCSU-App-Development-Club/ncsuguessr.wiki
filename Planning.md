@@ -1,0 +1,8 @@
+## TODO
+
+- Install [NativeWind](https://www.nativewind.dev/)
+- Verify that [Expo camera](https://docs.expo.dev/versions/latest/sdk/camera/) works
+- Try to install and run on Windows
+- Set up basic structure on [Figma](https://www.figma.com/)
+- Determine backend tech stack -- containerized API server + RDS? ([AWS ECS](https://aws.amazon.com/ecs/) or related alternatives)
+- Related to above, set up S3 for image storage
