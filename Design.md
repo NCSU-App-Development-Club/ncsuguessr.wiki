@@ -6,3 +6,7 @@
 
 TODO: establish a consistent design
 TODO: add page designs
+
+# Design
+
+NC State colors: [https://brand.ncsu.edu/assets/nc-state-color.pdf](https://brand.ncsu.edu/assets/nc-state-color.pdf)
