@@ -1,0 +1,1 @@
+For CloudFlare deployment, debugging icons not being uploaded as assets: [this github issue](https://github.com/expo/expo/issues/21568#issuecomment-1978794210)
